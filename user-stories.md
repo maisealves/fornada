@@ -16,6 +16,7 @@
 |---|---|---|---|
 | Tudo certo | a cliente está inscrita | o padeiro toca em "Saiu do forno" | ela recebe o aviso em até 1 minuto, com o nome da padaria e o tipo de pão |
 | Exceção | a cliente saiu da lista | uma fornada sai | ela não recebe nada |
+| Erro | o SMS não pôde ser entregue, porque o número da cliente não existe mais | o padeiro toca em "Saiu do forno" |ela não recebe nada, os demais clientes recebem o aviso normalmente e o padeiro vê "Aviso enviado para X clientes; 1 não foi entregue|
 
 ### US03: Inscrever-se de um jeito simples
 **Como** cliente que não usa muito o celular, **quero** me inscrever de um jeito simples, **para** receber o aviso do pão sem precisar pedir ajuda.
